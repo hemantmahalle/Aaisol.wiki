@@ -1,0 +1,8 @@
+# ## Welcome to the [Aaisol](http://aaisolteam.com/) wiki!
+[Aaisol](http://aaisolteam.com/about-us.html)   is a [Software and website development Company](http://aaisolteam.com/). Which is always trying to keep its client satisfied. This can create a good relationship with the client. AAISOL   is working on approximately 20+ technologies. Such as  Cold fusion ,  WI-Max private internet network , .Linux server , Unix server ,  Android app development ,  iOS app development  ,  Window app development ,  PHP web development ,  Net Web and Desktop Development ,  CRM Module ,  ERP Development ,  GPS vehicle tracking system ,  Asset Tracking system ,  [Personal GPS tracking system](http://aaisolteam.com/blog.html) ,  JCB heavy Vehicle Tracking System ,  GPS School Vehicle         Tracking System ,  eCommerce Web Portal ,  Enterprise Solutions  ,  Facility Management ,  Server Management ,  Backup Management ,  Vendor Management ,  Heavy Server UPS Management ,  Asset Collection ,  Integrated circuit(chip level solution) ,  Promotional graphic design ,  SEO ,  Business Introductory Video Showcase ,  Oracle BI(Business Intelligence) ,  ThemeForest Theme Development ,  B2B portal development ,  Online Business Module ,  CMS Development( wordpress,Drupal,Magento)  ,  Framework development(Codeigniter) ,  Email Marketing ,  SMS marketing ,  Toll Free Number ,  Virtual Number system ,  IVR(Interactive Voice Response) ,   OBD(Voice SMS with response). 
+
+Get guaranteed result in [Digital Marketing](http://aaisolteam.com/blog_page_2.html) (SEO, SMO, PPC etc )
+
+If we fail to give you quality result we will refund your [paid amount](http://aaisolteam.com/pricing.html)
+
+Give us a chance to serve you better in very reasonable cost.
